@@ -1,4 +1,3 @@
-# Style Guide
 Any time more than a single author is involved in a project, differences in preference can diminish the code's readability. Here is the place to read up on all stylistic choices that we agree upon.
 
 ## Function and Variable Names
