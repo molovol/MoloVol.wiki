@@ -12,10 +12,23 @@ double addNumbers(double first_number, double second_number){
 ## Indents
 Two-space indentation is used. Make sure you are not using tabs.
 
+## Comments
+Some files can become large and difficult to overview, but it may not be sensible to split them into multiple files. Such is often the case for .cpp files containing many function definitions. Here, sections may be defined to grant a quick overview and simplify finding specific function definitions. The sections titles are written in uppercase, preceded and follow by a double slash. The line above and below the section title contains slashes to match the length of the title line.
+```c++
+/////////////
+// SECTION //
+/////////////
+```
+
+Comments may be made to indicate features or code blocks that are planned for future implementation. Such comments are marked by a capital "TODO" followed by a colon and a summary of planned actions. 
+```c++
+// TODO: Implement xyz soon.
+```
+
 ## Commit messages
 Much of this section is based on [this article](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/) written by Bolaji Ayodeji.
 
-Commit messages consist of a summary line and - if necessary - a body that contains further explanation. Summary line and body **must** be separated by an empty line, in order to allow processing by external programs.
+Commit messages consist of a summary line and - if necessary - a body that contains further explanation. Summary line and body **must** be separated by an empty line, in order to allow processing by external programs. When committing via the console, `git commit` will open the default editor and allow writing a commit message. Alternatively, `git commit -m "Summary Line"` or `git commit -m "Summary Line" -m "Body"` can be used.
 ### Summary Line
 * Contains a short and precise summary of the changes
 * No longer than 50 characters, unless clarity can be greatly improved
@@ -24,5 +37,5 @@ Commit messages consist of a summary line and - if necessary - a body that conta
 ### Body
 * Contains information on the changes
 * Wraps after about 72 characters
-
-When committing via the console, `git commit` will open the default editor and allow writing a commit message. Alternatively, `git commit -m "Summary Line"` or `git commit -m "Summary Line" -m "Body"` can be used.
+* If a commit resolves a specific issue, the issue can be closed by adding a line to read:
+`Resolved: #(Issue Number)`
