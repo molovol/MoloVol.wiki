@@ -1,8 +1,8 @@
 ```c++
-[[Space]]::setBoundaries(const std::vector<Atom>& atoms)
+void Space::setBoundaries(const std::vector<Atom>& atoms)
 ```
 
-This method defines the boundaries of a box so that it contains all atoms that are contained in a vector of atoms. The boundaries are defined by two arrays containing the cartesian coordinates of the box' diagonally opposed vertices. These arrays, ``cart_min`` and ``cart_max`` are members of the Space class.
+This method of the [[Space]] class defines the boundaries of a box so that it contains all atoms that are contained in a vector of atoms. The boundaries are defined by two arrays containing the cartesian coordinates of the box' diagonally opposed vertices. These arrays, ``cart_min`` and ``cart_max`` are members of the Space class.
 
 ## Process
 For every atom in the vector ``atoms`` its cartesian coordinates are compared to the coordinates stored in ``cart_min`` and ``cart_max``. For any dimension, whenever a coordinate is lower than or higher than the stored coordinates the box gets expanded by replacing the corresponding coordinate in ``cart_min`` or ``cart_max`` respectively. This is schematically shown in the following image.
