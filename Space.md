@@ -7,6 +7,7 @@ Space(std::vector<Atom>& atoms, const double& bottom_level_voxel_dist, const int
 The constructor is a wrapper function that calls [[setBoundaries()]] and [[setGrid()]]. This first defines the size of the box containing all atoms, then populates the box with the appropriate number of voxels. The box size is given by ``cart_min`` and ``cart_max`` and the voxels are stored in ``grid``.
 ## Private Methods
 [[setBoundaries()]]
+[[setGrid()]]
 ## Private Members
 ```c++
 std::array<double,3> cart_min
