@@ -5,7 +5,7 @@ This method of the [[Space]] class fills the box containing all atoms, previousl
 
 Only top level voxels are initialised here. Since the volume calculation algorithm is based on an octree aproach, i.e., each voxel may be split into eight subvoxels if it cannot be holistically characterised, "top level voxel" refers to the voxels on the top of the respective octree.
 ## Process
-First, the number of top level voxels _n_<sub>steps</sub> is determined along each spacial dimension _i_ according to:
+First, the number of top level voxels _n_<sub>steps</sub> is determined along each spacial dimension _i_ according to the following equation and then saved as an array in ``n_gridsteps``.
 
 ![f-steps]
 
