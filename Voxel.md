@@ -9,7 +9,7 @@ This splitting cannot continue indefinitely, nor does it need to for a sufficien
 
 The bottom-level voxel edge length is the value that determines the resolution of the volume calculation. The maximum tree depth, on the other hand, determines the efficiency of the algorithm. Increasing the tree depth can reduce the number of voxels that need to have a type assigned.
 
-Since the user specifies both the bottom-level voxel edge length _r_ and the maximum tree depth _d_, the top-level voxel's edge length is never explicitly expressed. It can, however, be obtained from the other two inputs.
+Since the user specifies both the bottom-level voxel edge length _r_ and the maximum tree depth _d_, the top-level voxel's edge length _r_<sub>max</sub> is never explicitly expressed. It can, however, be obtained from the other two inputs.
 
 ![f-dist]
 
