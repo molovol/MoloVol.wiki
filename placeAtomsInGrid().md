@@ -8,7 +8,7 @@ First, the member ``cart_min`` is accessed via [[getOrigin()]] and saved for lat
 
 Instances of the [[Voxel]] class do not store their own position due to memory cost. Instead, it is possible to access the position of any voxel in the [[Space]] class via its members. The distance between voxels _r_<sub>max</sub> can be obtained from the bottom-level voxel distance _r_  and the maximum octree depth _d_, stored as ``grid_size`` and ``max_depth`` respectively.
 
-![f-dist]
+[[images/f-dist]]
 
 Using ``n_gridsteps``, obtained in [[setGrid()]], the method iterates over all voxels in all dimensions. The voxel centre position **r**<sub>_x,y,z_</sub> is determined using the integer indices _x_, _y_, and _z_.
 
