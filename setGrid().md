@@ -15,7 +15,7 @@ with the box size <i>l<sub>i</sub></i>, the grid size, i.e., the bottom level vo
 
 Finally, the ``grid`` vector is initialised with _n_<sub>voxels</sub> default instances of the [[Voxel]] class.
 
-The resulting grid is displayed schematically for the 2D case in the following image. Subvoxels are marked as coloured squares.
+The resulting grid is displayed schematically for the 2D case in the following image. Subvoxels are marked as coloured squares, the tree depth is 2.
 
 [[images/setGrid_01.png]]
 
