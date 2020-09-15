@@ -8,6 +8,7 @@ The constructor is a wrapper function that calls [[setBoundaries()]] and [[setGr
 ## Private Methods
 * [[setBoundaries()]]
 * [[setGrid()]]
+* [[placeAtomsInGrid()]]
 ## Private Members
 ```c++
 std::array<double,3> cart_min
