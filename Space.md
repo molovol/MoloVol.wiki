@@ -12,5 +12,8 @@ The constructor is a wrapper function that calls [[setBoundaries()]] and [[setGr
 ```c++
 std::array<double,3> cart_min
 std::array<double,3> cart_max
+std::array<size_t,3> n_gridsteps
 std::vector<Voxel> grid
+double grid_size
+int max_depth
 ```
