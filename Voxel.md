@@ -22,6 +22,8 @@ Voxels can be assigned different types, based on their relation to surrounding a
 
 ## Public Methods
 * [[determineType()]]
+* [[isProbeExcluded()]]
+* [[isExcludedByPair()]]
 
 ## Private Members
 ```c++
