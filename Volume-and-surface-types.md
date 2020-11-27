@@ -49,7 +49,7 @@ The program MoloVol does not propose to calculate such a volume or surface area 
 * outside probe excluded molecular volume = **V<sub>mol-exc</sub>** + **V<sub>void-occ-cavities</sub>**
 * outside probe accessible molecular volume = **V<sub>mol-acc</sub>** + **V<sub>void-acc-cavities</sub>**
 
-The image below illustrate what would correspond to the **outside probe excluded molecular volume** sometimes simply referred as the **molecular volume** in biochemistry.
+The image below illustrate what would corresponds to the **outside probe excluded molecular volume** sometimes simply referred as the **molecular volume** in biochemistry.
 
 <img src="https://user-images.githubusercontent.com/65511614/100405473-fa0d4000-3063-11eb-85d5-2ef80cb3a46f.png" width="401" height="403">
 
