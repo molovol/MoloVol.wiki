@@ -9,6 +9,21 @@ double addNumbers(double first_number, double second_number){
 }
 ```
 
+Private members generally begin with an underscore (`_member`) while static members should be marked as follows: `s_member`.
+
+```c++
+class MyClass {
+  ...
+  public:
+    double length;
+  private:
+    int _size
+    inline static std::string s_word = "hello";
+};
+```
+
+There is an important exception to this general rule. In order to be stylistically compatible with the wxWidgets library, some methods and members within the `MainFrame` class (derived from wxFrame) use a different convention. Event functions such as `OnBrowse()` use CamelCase with a leading capital to mirror inherited functions such as `OnInit()`. Members use camelCase with a leading lowercase letter. However, functions that are used by the Controller to communicate with the GUI generally follow the style described above.
+
 ## Indents
 Two-space indentation is used. Make sure you are not using tabs.
 
