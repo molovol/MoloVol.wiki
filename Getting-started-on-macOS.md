@@ -5,7 +5,7 @@ This article provides a detailed explanation of how to set up a command line dev
 You may need to first install Xcode command line tools, if you haven't already. This should be as easy as running the following command in the terminal.
 
 ```console
-`$ xcode-select --install`
+$ xcode-select --install
 
 ```
 
