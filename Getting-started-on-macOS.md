@@ -98,7 +98,7 @@ The compiled app will be placed in the `bin` folder.
 myname:MoloVol$ bin/MoloVol
 ```
 
-## Creating a installation file (.dmg)
+## Creating an installation file (.dmg)
 
 You can create your own .dmg file with which to easily install MoloVol. First make sure that there are no binaries or build files left anywhere.
 
