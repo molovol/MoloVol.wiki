@@ -1,4 +1,8 @@
-This article provides a detailed explanation of how to set up a command line development environment on macOS and compile MoloVol. This has been tested with Catalina and Big Sur.
+MoloVol will be distributed by providing download links to .dmg files. These files should be familiar to anyone who experience installing applications on macOS. If such file is available for your platform and you just want to use the software then this article is not for you.
+
+This article provides a detailed explanation of how to set up a command line development environment on macOS and compile MoloVol. You may want to do this if the installation file is not available for your platform or macOS version or if you would like to contribute to the project.
+
+This guide has been tested with Catalina and Big Sur.
 
 # Installing Xcode command line tools
 
@@ -92,4 +96,24 @@ The compiled app will be placed in the `bin` folder.
 
 ```console
 myname:MoloVol$ bin/MoloVol
+```
+
+## Creating a installation file (.dmg)
+
+You can create your own .dmg file with which to easily install MoloVol. First make sure that there are no binaries or build files left anywhere.
+
+```console
+myname:MoloVol$ make cleanall
+```
+
+Then simply run the following command and a .dmg file should be created inside the `bin/` folder.
+
+```console
+myname:MoloVol$ make dmg
+```
+
+In order to open the newly created file from the command line use the `open` command.
+
+```console
+myname:MoloVol$ open bin/MoloVol_macOS_version.dmg
 ```
