@@ -47,7 +47,7 @@ Afterwards run the configuration executable in the parent folder with the follow
  * Build a universal library for 64 bit and ARM architectures. Needed for compiling the code on CPU chips with ARM architecture such as Apple M1.
 
 ```console
-myname:build-debug$ ../configure --enable-debug --disable-shared --enable-unicode --with-macosx-version-min=10.6 --enable-universal_binary=arm64,x86_64
+myname:build-debug$ ../configure --enable-debug --disable-shared --enable-unicode --with-macosx-version-min=10.15 --enable-universal_binary=arm64,x86_64
 ```
 
 Now you're ready to compile. Simply run:
