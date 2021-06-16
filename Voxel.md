@@ -1,13 +1,13 @@
-This small [[class|List of Classes]] defines individual voxels and subvoxels. Voxels are essentially 3D pixels, cubic in shape. The only information contained within instances of this class is their type in relation to the atoms in the space. Furthermore, every Voxel objects is also an octree, i.e., containing either no or eight children. Positional information about voxels is not stored explicitly, but can be inferred from the corresponding [[Space]] object.
+This small [[class|List of Classes]] defines individual voxels and subvoxels. Voxels are essentially 3D pixels, cubic in shape. The only information contained within instances of this class is their type and their identity (see below). Furthermore, Voxel objects may be part of an [[octree|Octree]], i.e., be a parent to eight children. Positional information about voxels is not stored explicitly, but can be inferred from the corresponding [[Space]] object, in which all voxel objects are stored.
 
 ## Top-Level and Bottom-Level Voxels
 It makes sense to distinguish between without parent voxel, i.e., top-level voxels, and the smallest subvoxels that any voxel may be broken down to, i.e., bottom-level voxels.
 
-Top-level voxels are stored in a vector within an instance of the [[Space]] class. If during the [[type assignment routine|traverseTree()]] a voxel is determined to be of "mixed" kind, the voxel is [[split|splitVoxel()]] into eigth subvoxels that have half the edge length and are spatially arranged in a 2×2×2 grid, such that they fill out the parent voxel. The eight subvoxels are stored in the `data` member.
+Top-level voxels are stored in a vector within an instance of the [[Space]] class. If during the [[type assignment routine|traverseTree()]] a voxel is determined to be of "mixed" kind, the voxel is [[split|splitVoxel()]] into eight subvoxels that have half the edge length and are spatially arranged in a 2×2×2 grid, such that they fill out the parent voxel. The eight subvoxels are stored inside the Space object.
 
-This splitting cannot continue indefinitely, nor does it need to for a sufficiently accurate result. Once the subvoxels have hit a maximum tree depth and have thus also hit the minimum edge length (both specified by the user), the "mixed" type becomes forbidden and no more splitting can occur. These are bottom-level voxels. Whether a voxel is split depends on its surroundings so that it is not guaranteed, that every voxel tree will contain bottom-level voxels. They are however implied and it is none often useful to think of them as present.
+This splitting cannot continue indefinitely, nor does it need to for a sufficiently accurate result. Once the subvoxels have hit a maximum tree depth and have thus also hit the minimum grid resolution (both specified by the user), the "mixed" type becomes forbidden and no more splitting can occur. These are bottom-level voxels.
 
-The bottom-level voxel edge length is the value that determines the resolution of the volume calculation. The maximum tree depth, on the other hand, determines the efficiency of the algorithm. Increasing the tree depth can reduce the number of voxels that need to have a type assigned.
+The bottom-level voxel edge length is the value that determines the resolution of the volume calculation. The octree depth, on the other hand, determines the efficiency of the algorithm. Increasing the octree depth can reduce the number of voxels that need to be evaluated
 
 Since the user specifies both the bottom-level voxel edge length _r_ and the maximum tree depth _d_, the top-level voxel's edge length _r_<sub>max</sub> is never explicitly expressed. It can, however, be obtained from the other two inputs.
 
@@ -16,19 +16,34 @@ Since the user specifies both the bottom-level voxel edge length _r_ and the max
 ## Types
 Voxels can be assigned different types, based on their relation to surrounding atoms. In the case of bottom-level voxels only the centre position is relevant.
 
-* `'a'` - Voxel is inside of atom.
-* `'e'` - Voxel is outside of atom, i.e., empty.
-* `'m'` - Voxel is mixed, i.e., partially inside an atom.
+The voxel type is stored in a byte where each bit marks a different type. All types are therefore orthogonal to each other.
+
+Bitposition:
+ * `0` - Final type has been assigned, do not change anymore.
+ * `1` - Voxel is inside of an atom.
+ * `2` - Voxel is inaccessible by probe.
+ * `3` - Voxel is accessible by small probe core.
+ * `4` - Voxel is accessible by small probe shell but not core.
+ * `5` - Voxel is accessible by large probe core.
+ * `6` - Voxel is accessible by large probe shell but not core.
+ * `7` - Voxel contains subvoxels.
+
+Parent voxel types are determined by the types of all children. The parent type is determined by a bitwise `OR` operation for all bit positions except `0` and `7`. Bit position `0` is determined by a bitwise `AND` operation while bit position `7` is set to true.
+
+## Identity
+
+The identity is an integer number used to determine which cavity a voxel belongs to. Voxels belonging to the same cavity are assigned the same identity. For core type voxels, any other core or shell type neighbor voxel is assigned the same identity. Identities are assigned as part of a [[flood fill algorithm|floodFill()]].
 
 ## Public Methods
 * [[determineType()]]
 * [[isProbeExcluded()]]
 * [[isExcludedByPair()]]
+* [[floodFill()]]
 
 ## Private Members
 ```c++
-char type
-std::vector<Voxel> data
+  char _type
+  unsigned char _identity
 ```
 
 [f-dist]: https://chart.apis.google.com/chart?cht=tx&chl=r_{\mathrm{max}}=r\cdot2^d
