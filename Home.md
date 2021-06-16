@@ -4,4 +4,4 @@ If you'd like to contribute, check out the [[Style Guide]]. Check out the follow
  * [[Getting started on macOS]]
  * [[Getting started on Linux]]
 
-Documentation on classes and functions can be found through the search bar or through the [[List of Classes]].
+Documentation on classes and functions can be found through the search bar or through the [[List of Classes and Structures]].
