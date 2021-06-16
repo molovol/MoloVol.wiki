@@ -39,10 +39,15 @@ myname:wxWidgets-3.1.5$ mkdir build-debug
 myname:wxWidgets-3.1.5$ cd build-debug
 ```
 
-Afterwards run the configuration executable in the parent folder with the following flags: Enable building for debugging, disable "shared" to obtain a static library, enable unicode support, and build a universal library for 64 bit and ARM architectures. The latter flag is needed for compiling the code on CPU chips with ARM architecture such as Apple M1.
+Afterwards run the configuration executable in the parent folder with the following flags:
+ * Enable building for debugging.
+ * Disable "shared" to obtain a static library.
+ * Enable unicode support.
+ * Minimum supported macOS version.
+ * Build a universal library for 64 bit and ARM architectures. Needed for compiling the code on CPU chips with ARM architecture such as Apple M1.
 
 ```console
-myname:build-debug$ ../configure --enable-debug --disable-shared --enable-unicode --enable-universal_binary=arm64,x86_64
+myname:build-debug$ ../configure --enable-debug --disable-shared --enable-unicode --with-macosx-version-min=10.6 --enable-universal_binary=arm64,x86_64
 ```
 
 Now you're ready to compile. Simply run:
