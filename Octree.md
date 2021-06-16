@@ -40,7 +40,7 @@ Detailed pixel numbers:
 
 The increase in efficiency is expected to be higher in 3D with an octree than in 2D with a quadtree since each additional octree level would lead to up to 8 times fewer voxels to analyze (as opposed to the 4 times fewer pixels with a quadtree). 
 
-# Optimal octree level
+## Optimal octree level
 
 Interestingly, in the example above, a level 4 quadtree would have led to 4 more pixels at level 4 but no pixel at level 5 which means a total of 1704 pixels to analyze. Technically, the level 4 quadtree would have been more efficient than the level 5 illustrated above. 
 
