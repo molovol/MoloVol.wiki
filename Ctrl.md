@@ -8,7 +8,7 @@ The controller is represented by the Ctrl class. The Ctrl class is implemented i
 ```c++
 Ctrl()
 ```
-The constructor should only be called once, exclusively through the static getInstance() function. The first time getInstance() is called it creates and stores a pointer to a Ctrl object. The resulting pointer is stored inside `s_instance` and remains valid for the entire runtime. Each consecutive calls to getInstance() simply return the stored pointer.
+The constructor should only be called once, exclusively through the static `getInstance()` function. The first time `getInstance()` is called it creates and stores a pointer to a Ctrl object. The resulting pointer is stored inside `s_instance` and remains valid for the entire runtime. Each consecutive calls to `getInstance()` simply return the stored pointer.
 
 ## Public Methods
 * [[getInstance()|https://github.com/jmaglic/MoloVol/wiki/Ctrl#contructor]] (static)
