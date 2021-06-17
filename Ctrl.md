@@ -10,11 +10,11 @@ Ctrl()
 ```
 The constructor should only be called once, exclusively through the static `getInstance()` function. The first time `getInstance()` is called it creates and stores a pointer to a Ctrl object. The resulting pointer is stored inside `s_instance` and remains valid for the entire runtime. Each consecutive calls to `getInstance()` simply return the stored pointer.
 
-## Public Methods
+## Methods
 * [[getInstance()|https://github.com/jmaglic/MoloVol/wiki/Ctrl#contructor]] (static)
 * [[runCalculation()]]
 
-## Private Members
+## Members
 ```c++
 static Ctrl* s_instance
 static MainFrame* s_gui
