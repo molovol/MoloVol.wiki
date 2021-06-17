@@ -4,7 +4,7 @@ The advantage of this design pattern is, that the Model operates entirely indepe
 
 The controller is represented by the Ctrl class. The Ctrl class is implemented in a [singleton design pattern](https://en.wikipedia.org/wiki/Singleton_pattern) in order to make sure that only one Ctrl instance can exist and to allow the Controller to be accessed from any class (although it is usually preferable to go through the Model or View).
 
-## Contructor
+## Constructor
 ```c++
 Ctrl()
 ```
