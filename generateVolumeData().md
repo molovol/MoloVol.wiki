@@ -1,7 +1,7 @@
 ```c++
 CalcReportBundle Model::generateVolumeData()
 ```
-Method of the [[Model]] class. It makes preparations for the type assignment algorithm, then calls the type assignment. It returns a structure containing the volume data and user options.
+Method of the [[Model]] class. It makes preparations for the type assignment algorithm, then calls the volume calculation. It returns a structure containing the volume data and user options.
 
 ## Implementation
 
@@ -12,4 +12,4 @@ Before beginning the type assignment algorithm, a few preparations are done:
 * A [[Space]] object is [[generated and stored|defineCell()]] in order to provide a cuboid cell, large enough to contain all atoms. The size of the cell is determined based on the position of the atoms.
 * A [[chemical formula is generated|generateChemicalFormula()]] based on the atoms that are included in the calculation.
 
-Once all preparations are done, the [[type assignment algorithm is started|calcVolume()]] and a [[CalcReportBundle]] is returned.
+Once all preparations are done, the [[volume calculation|calcVolume()]] is started and a [[CalcReportBundle]] is returned.
