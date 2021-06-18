@@ -36,17 +36,23 @@ Parent voxel types are determined by the types of all children. The parent type 
 
 The identity is an integer number used to determine which cavity a voxel belongs to. Voxels belonging to the same cavity are assigned the same identity. For core type voxels, any other core or shell type neighbor voxel is assigned the same identity. Identities are assigned as part of a [[flood fill algorithm|floodFill()]].
 
-## Public Methods
+## Methods
 * [[determineType()]]
 * [[isProbeExcluded()]]
 * [[isExcludedByPair()]]
 * [[evalRelationToAtoms()]]
 * [[floodFill()]]
+* [[passTypeToChildren()]]
 
-## Private Members
+## Members
 ```c++
   char _type
   unsigned char _identity
+  static Space* s_cell
+  static AtomTree* s_atomtree
+  static double s_r_probe
+  static bool s_masking_mode
+  static SearchIndex s_search_index
 ```
 
 [f-dist]: https://chart.apis.google.com/chart?cht=tx&chl=r_{\mathrm{max}}=r\cdot2^d
