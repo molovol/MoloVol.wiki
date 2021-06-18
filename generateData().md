@@ -1,5 +1,5 @@
 ```c++
-CalcReportBundle generateData();
+CalcReportBundle Model::generateData();
 ```
 
 Method of the [[Model]] class. This is a small function whose main task is to request the volume calculation and the surface calculation if required. This method does not accept any arguments, but requires all calculation [[parameters to be set beforehand|setParameters()]].
