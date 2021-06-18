@@ -3,6 +3,7 @@ This class makes up the "model" side of the [Model-View-Controller design patter
 ## Methods
 * [[defineCell()]]
 * [[generateData()]]
+* [[generateVolumeData()]]
 ## Members
 ```c++
 Space cell
