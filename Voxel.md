@@ -43,6 +43,7 @@ The identity is an integer number used to determine which cavity a voxel belongs
 * [[evalRelationToAtoms()]]
 * [[floodFill()]]
 * [[passTypeToChildren()]]
+* [[getSubvoxel()]]
 
 ## Members
 ```c++
