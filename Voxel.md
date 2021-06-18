@@ -28,6 +28,8 @@ Bitposition:
  * `6` - Voxel is accessible by large probe shell but not core.
  * `7` - Voxel contains subvoxels.
 
+The bit positions run from right to left, i.e. `76543210`.
+
 Parent voxel types are determined by the types of all children. The parent type is determined by a bitwise `OR` operation for all bit positions except `0` and `7`. Bit position `0` is determined by a bitwise `AND` operation while bit position `7` is set to true.
 
 ## Identity
@@ -38,6 +40,7 @@ The identity is an integer number used to determine which cavity a voxel belongs
 * [[determineType()]]
 * [[isProbeExcluded()]]
 * [[isExcludedByPair()]]
+* [[evalRelationToAtoms()]]
 * [[floodFill()]]
 
 ## Private Members
