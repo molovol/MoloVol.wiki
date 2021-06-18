@@ -6,5 +6,5 @@ This class makes up the "model" side of the [Model-View-Controller design patter
 * [[generateVolumeData()]]
 ## Members
 ```c++
-Space cell
+Space _cell
 ```
