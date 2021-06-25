@@ -79,7 +79,7 @@ myname:build-debug$ make clean
 If you ever wish to remove the installation, run the following command from your build folder.
 
 ```console
-myname:build-debug$ make clean
+myname:build-debug$ make uninstall
 ```
 
 # Downloading and compiling the source code
