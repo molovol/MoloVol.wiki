@@ -4,7 +4,7 @@ This class makes up the "model" side of the [Model-View-Controller design patter
 * [[defineCell()]]
 * [[generateData()]]
 * [[generateVolumeData()]]
-* [[calcVolume()]]
+* [[prepareVolumeCalc()]]
 ## Members
 ```c++
 Space _cell
