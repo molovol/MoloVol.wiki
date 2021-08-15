@@ -23,7 +23,7 @@ There are two main categories of volume with several variants or subcategories:
    * **Probe excluded molecular volume** (**V<sub>mol-exc</sub>**) corresponding to the space delimited by the **S<sub>exc</sub>** and containing the atoms.
    * **Probe accessible molecular volume** (**V<sub>mol-acc</sub>**) corresponding to the space delimited by the **S<sub>acc</sub>** and containing the atoms. This type of volume can be defined but, to the best of our knowledge, has no interesting physical meaning and is not used. Yet it is still an output result the program can provide if it can be of any use.
 * **Void volumes** which correspond to the empty space unoccupied by atoms (the "negative" of the molecular volumes):
-   * **Complete void** (**V<sub>void-total</sub>**) corresponding to the unoccupied space delimited by the **S<sub>vdw</sub>**.
+   * **Complete void** (**V<sub>void-total</sub>**) corresponding to the space unoccupied by atoms, delimited by the **S<sub>vdw</sub>**.
    * **Probe excluded void** (**V<sub>void-exc</sub>**) corresponding to the space not covered by the atoms nor the probes between **S<sub>vdw</sub>** and **S<sub>exc</sub>**.
    * **Probe occupied void** (**V<sub>void-occ</sub>**) corresponding to the space that can be covered by the full probe floating around atoms and delimited by **S<sub>exc</sub>**.
    * **Probe accessible void** (**V<sub>void-acc</sub>**) corresponding to the space that can be covered by the center of the probe floating around atoms and delimited by **S<sub>acc</sub>**.
