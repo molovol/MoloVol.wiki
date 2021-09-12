@@ -32,7 +32,7 @@ All file path arguments can be either absolute or relative to the place where th
 | -g  | --grid | Spatial resolution of the underlying grid | Integer |
 | -fs  | --file-structure | Path to the structure file | Path |
 | -fe  | --file-elements | Path to the elements file | Path |
-| -do  | --file-elements | Path to the directory output | Path |
+| -do  | --dir-output | Path to the directory output | Path |
 | -r2  | --radius2 | Large probe radius, also enables two-probe mode | Decimal number |
 | -d  | --depth | Octree depth | Integer |
 | -ht  | --hetatm | Include HETATM from pdb file | none |
