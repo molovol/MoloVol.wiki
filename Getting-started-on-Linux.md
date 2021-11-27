@@ -83,7 +83,7 @@ myname@mycomputer:~/wx/wxWidgets-3.1.5/build-debug$ make clean
 If you ever wish to remove the installation, run the following command from your build folder.
 
 ```console
-myname@mycomputer:~/wx/wxWidgets-3.1.5/build-debug$ make clean
+myname@mycomputer:~/wx/wxWidgets-3.1.5/build-debug$ make uninstall
 ```
 
 # Downloading and compiling the source code
