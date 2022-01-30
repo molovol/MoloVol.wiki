@@ -2,6 +2,8 @@
 bool Voxel::isExcludedByPair(const Vector& vec_vxl, const Vector& vec_atat, const double& rad_atom1, const double& rad_atom2, const double& rad_probe);
 ```
 
+### This page no longer reflect the actual code
+
 This method checks whether a pair of atoms make the [[voxel|Voxel]] inaccessible by a spherical probe. The voxel position is given by the [[vector|Vector]] ``vec_vxl`` relative to one of the atoms. The vector ``vec_atat`` points from the atom located at the origin to the other atom. The radii of the atoms are given by ``rad_atom1`` and ``rad_atom2``, and the radius of the probe is given by ``rad_probe``.
 
 This problem can be reduced to a 2 dimensional problem, by conducting all calculations in the plane spanned by the two vectors. Furthermore, the two atoms only allow a hypothetical probe to protrude between the atoms to a defined point. This point, together with the centres of the two atoms define a triangle that is useful for the calculations.
