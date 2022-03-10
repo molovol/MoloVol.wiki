@@ -37,7 +37,7 @@ All file path arguments can be either absolute or relative to the place where th
 | -d  | --depth | Octree depth | Integer |
 | -ht  | --hetatm | Include HETATM from pdb file | none |
 | -uc  | --unitcell | Analyze unit cell | none |
-| -df  | --surface | Calculate surface areas | none |
+| -sf  | --surface | Calculate surface areas | none |
 | -xr  | --export-report | Export report (requires:-do) | none |
 | -xt  | --export-total | Export total surface map (requires:-do) | none |
 | -xc  | --export-cavities | Export surface maps for all cavities (requires:-do) | none |
