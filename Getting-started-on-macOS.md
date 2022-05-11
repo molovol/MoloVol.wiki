@@ -132,7 +132,7 @@ CMake options can be set either when creating the build files for the first time
 If you are building on a Mac with Apple Silicon (arm64 architecture), you need to manually set the target architecture to arm64. Otherwise, the executable will be built for x86\_64 architecture.
 
 ```console
-myname/build$ cmake . -DCMAKE_OSX_ARCHITECTURES=arm64
+myname:build$ cmake . -DCMAKE_OSX_ARCHITECTURES=arm64
 ```
 
 There are three additional build options. Each is set to `OFF` by default.
