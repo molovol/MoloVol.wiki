@@ -122,7 +122,7 @@ myname:build$ ./MoloVol
 
 ## CMake options
 
-CMake options can be set either when creating the build files for the first time (1) or afterwards (2) by changing cache variables.
+CMake options can be set either when creating the build files for the first time (1) or afterwards (2) by changing cache variables. This is done with a leading `-D` and by specifying the value with an equals sign.
 
 ```console
 (1) myname:build$ cmake -DCMAKE_OPTION=ON ..
@@ -138,7 +138,15 @@ myname:build$ cmake . -DCMAKE_OSX_ARCHITECTURES=arm64
 There are three additional build options. Each is set to `OFF` by default.
  * `ABS_RESOURCE_PATH` - If enabled, the paths to the 'elements' and space group files are set to a platform specific absolute path
  * `OSX_FAT_FILE` - Builds an arm64/x86\_64 fat file on macOS
- * `ENABLE_TEST` - Enables the build target 'test', with which test/main.cpp is compiled. This serves to provide a quick way to test ideas but requires that test/main.cpp exists
+ * `MOLOVOL_BUILD_TESTING` - Enables MoloVol unit tests
+
+For unit tests to work, it is additionally necessary to enable the higher level option `BUILD_TESTING`.
+
+For development it is recommended to use the following configuration:
+
+```console
+myname:build$ cmake .. -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_TYPE=RELEASE -DMOLOVOL_BUILD_TESTING=ON -DBUILD_TESTING=ON
+```
 
 ## Creating an installation file (.dmg) - DEPRECIATED
 
