@@ -91,7 +91,7 @@ myname@mycomputer:~/wx/wxWidgets-3.1.5/build-debug$ make uninstall
 You will need to install Git if you haven't already. Visit https://git-scm.com. Once you have Git installed on your computer you can clone the repository to download all files to your local machine.
 
 ```console
-myname@mycomputer:~$ git clone https://github.com/jmaglic/MoloVol
+myname@mycomputer:~$ git clone https://github.com/molovol/MoloVol
 myname@mycomputer:~$ cd MoloVol
 ```
 
