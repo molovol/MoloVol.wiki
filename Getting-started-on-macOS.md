@@ -148,7 +148,7 @@ For development it is recommended to use the following configuration:
 myname:build$ cmake .. -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_TYPE=RELEASE -DMOLOVOL_BUILD_TESTING=ON -DBUILD_TESTING=ON
 ```
 
-## Creating an installation file (.dmg) - DEPRECIATED
+## Creating an installation file (.dmg) - DEPRICATED
 
 *This section relies on the use of a custom Makefile. This Makefile is being depreciated in favour of a CMake-based approach.*
 
