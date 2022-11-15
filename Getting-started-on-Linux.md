@@ -1,4 +1,4 @@
-MoloVol will be distributed by providing download links to .deb files. These files can be used to install applications on Ubuntu and Debian flavoured distributions of Linux. If such file is available for your platform and you just want to use the software then this article is not for you.
+MoloVol is distributed by providing download links to deb files. These files can be used to install applications on Ubuntu and Debian flavoured distributions of Linux. If such file is available for your platform and you just want to use the software then this article is not for you.
 
 This article provides a detailed explanation of how to set up a command line development environment on Linux and compile MoloVol. You may want to do this if no installation file is available for your platform/ OS version/ CPU architecture or if you would like to contribute to the project.
 
@@ -107,28 +107,39 @@ The compiled app will be placed in the `bin` folder.
 myname@mycomputer:~/MoloVol$ bin/MoloVol
 ```
 
-## Creating an installation file (.deb)
+## Creating an installation file (deb)
 
-You may create your own .deb file that can be used to easily install MoloVol. In order to create a .deb file, you will need access to the `convert` command that is part of GraphicsMagick.
+A [deb file](https://en.wikipedia.org/wiki/Deb_(file_format)) is an installation package for 
+Ubuntu and Debian distributions of Linux. It contains the application binary along with a collection
+of other files, such as the licence, icons, and a short changelog. deb files allow easy installation
+of applications.
+
+Packing of the deb file is supported through CPack contained in CMake. Find info on how to
+install CMake [here](https://cmake.org/install/).
+
+As part of the packing process, the png file containing the application icon will be resized to all
+supported sizes. This requires the `convert` command that is part of GraphicsMagick. To install:
 
 ```console
 $ sudo apt install graphicsmagick-imagemagick-compat
 ```
 
-Navigate to the root directory of the cloned repository, if you are not already there. First make sure there are no binary or build files remaining from previous compilations.
+Inside the build directory, compile the application using CMake. Make sure to enable 
+`MOLOVOL_ABS_RESOURCE_PATH`.
 
 ```console
-myname@mycomputer:~/MoloVol$ make cleanall
+myname@mycomputer:~/build$ cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DMOLOVOL_ABS_RESOURCE_PATH=ON
+myname@mycomputer:~/build$ make
 ```
 
-Then create the .deb file by running the following command.
+Then create the deb file by running the following command.
 
 ```console
-myname@mycomputer:~/MoloVol$ make deb
+myname@mycomputer:~/MoloVol$ cpack -G DEB
 ```
 
-If successful, there will be a .deb file inside the `bin/` folder. In order to install the application from the command line, simply run the following command.
+If successful, there will be a deb file inside the build folder. In order to install the application from the command line, simply run the following command.
 
 ```console
-myname@mycomputer:~/MoloVol$ dpkg -i bin/MoloVol_debian_version.deb 
+myname@mycomputer:~/build$ dpkg -i MoloVol_debian_arm64_v1.0.deb
 ```
