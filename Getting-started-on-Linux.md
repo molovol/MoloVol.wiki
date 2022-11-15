@@ -95,17 +95,7 @@ myname@mycomputer:~$ git clone https://github.com/molovol/MoloVol
 myname@mycomputer:~$ cd MoloVol
 ```
 
-If you have all dependencies installed, you should be able to easily compile the program by running:
-
-```console
-myname@mycomputer:~/MoloVol$ make
-```
-
-The compiled app will be placed in the `bin` folder.
-
-```console
-myname@mycomputer:~/MoloVol$ bin/MoloVol
-```
+[[Compilation of the application is done using CMake|Compiling using CMake]].
 
 ## Creating an installation file (deb)
 
