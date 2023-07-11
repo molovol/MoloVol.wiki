@@ -101,25 +101,23 @@ myname:~$ cd MoloVol
 
 [[Compilation of the application is done using CMake|Compiling using CMake]].
 
-## Creating an installation file (.dmg) - DEPRICATED
+## Creating an installation file (.dmg)
 
-*This section relies on the use of a custom Makefile. This Makefile is being depreciated in favour of a CMake-based approach.*
-
-You can create your own .dmg file with which to easily install MoloVol. First make sure that there are no binaries or build files left anywhere.
+You can create your own .dmg file using CPack. First, create a build directory and configure CMake. Make sure to enable `CMAKE_MACOSX_BUNDLE`.
 
 ```console
-myname:MoloVol$ make cleanall
+myname:build$ cmake .. -DCMAKE_OSX_ARCHITECTURES=arm64 -DCMAKE_BUILD_TYPE=RELEASE -DCMAKE_MACOSX_BUNDLE=ON -DMOLOVOL_ABS_RESOURCE_PATH=ON
 ```
 
-Then simply run the following command and a .dmg file should be created inside the `bin/` folder.
+Afterwards, create the .dmg file by running CPack.
 
 ```console
-myname:MoloVol$ make dmg
+myname:build$ cpack -G DragNDrop
 ```
 
-In order to open the newly created file from the command line use the `open` command.
+To open the newly created file from the command line use the `open` command.
 
 ```console
-myname:MoloVol$ open bin/MoloVol_macOS_version.dmg
+myname:build$ open MoloVol_version_Darwin.dmg
 ```
 
