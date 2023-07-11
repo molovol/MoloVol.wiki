@@ -37,6 +37,12 @@ If you are building on a Mac with Apple Silicon (arm64 architecture), you need t
 myname:build$ cmake . -DCMAKE_OSX_ARCHITECTURES=arm64
 ```
 
+To build a Mac OS app bundle you need to enable this option.
+
+```console
+myname:build$ cmake . -DCMAKE_MAXOSX_BUNDLE=ON
+```
+
 There are three additional MoloVol-specific build options. Each is set to `OFF` by default.
  * `MOLOVOL_ABS_RESOURCE_PATH` - If enabled, the paths to the 'elements' and space group files are set to a platform specific absolute path
  * `MOLOVOL_OSX_FAT_FILE` - Builds an arm64/x86\_64 fat file on macOS
